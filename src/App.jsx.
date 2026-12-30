@@ -1,0 +1,73 @@
+
+import React from "react";
+
+export default function App() {
+  return (
+    <div style={{
+      minHeight: "100vh",
+      background: "#080d16",
+      color: "#ffffff",
+      fontFamily: "Arial, sans-serif",
+      padding: "24px"
+    }}>
+      <header style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center"
+      }}>
+        <h1 style={{letterSpacing: "3px", color: "#35b6ff"}}>
+          MOTORIQ
+        </h1>
+        <span>☰</span>
+      </header>
+
+      <main style={{marginTop: "55px"}}>
+        <p style={{color: "#35b6ff", letterSpacing: "2px"}}>
+          THE FUTURE OF MOBILITY
+        </p>
+
+        <h1 style={{fontSize: "42px", lineHeight: "1.1"}}>
+          Το αυτοκίνητο.<br />
+          Σε ένα νέο επίπεδο.
+        </h1>
+
+        <p style={{color: "#9ba9bb", lineHeight: "1.7"}}>
+          Όλες οι υπηρεσίες αυτοκινήτου σε μία έξυπνη πλατφόρμα.
+        </p>
+
+        <div style={{
+          background: "#121e30",
+          padding: "22px",
+          borderRadius: "18px",
+          marginTop: "35px"
+        }}>
+          <h2>Το Garage μου</h2>
+          <p style={{color: "#9ba9bb"}}>
+            Διαχειρίσου τα οχήματά σου.
+          </p>
+          <button>Προσθήκη αυτοκινήτου +</button>
+        </div>
+
+        <h2 style={{marginTop: "35px"}}>Υπηρεσίες MOTORIQ</h2>
+
+        {[
+          "Αναζήτηση αυτοκινήτου",
+          "Αξία μεταχειρισμένου",
+          "Έξυπνη συντήρηση",
+          "Ιστορικό οχήματος",
+          "Ασφάλεια & έξοδα",
+          "Αγορά και πώληση"
+        ].map((item) => (
+          <div key={item} style={{
+            background: "#121e30",
+            padding: "18px",
+            borderRadius: "12px",
+            marginTop: "12px"
+          }}>
+            {item} →
+          </div>
+        ))}
+      </main>
+    </div>
+  );
+}
